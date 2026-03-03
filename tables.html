@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table{
+            border: 1px solid black;
+            text-align: center;
+            border-collapse: collapse;
+        }
+        tr,td,th{
+            border: 1px solid black;
+        }
+        video{
+            border-radius: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Table Tag</h1>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="7">Time  Table</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th rowspan="7">Hours</td>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Social Studies</td>
+                <td>English</td>
+                <td>Hindi</td>
+                <td>Computer</td>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Social Studies</td>
+                <td>English</td>
+                <td>Hindi</td>
+                <td>Computer</td>
+            </tr>
+            <tr>
+                <td colspan="7">Lunch</td>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Social Studies</td>
+                <td>English</td>
+                <td>Hindi</td>
+                <td rowspan="2">Game</td>
+            </tr>
+            <tr>
+                <td>Math</td>
+                <td>Science</td>
+                <td>Social Studies</td>
+                <td>English</td>
+                <td>Hindi</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+    <h1>Audio Tag</h1>
+    <audio controls>
+        <source src = "Vichhorha - (Raag.Fm).mp3.mpeg">
+        <source src="Aayega Maza Ab Barsaat Ka (Slowed - Reverb)(audiosong.in) (1).mp3">
+        Your browser does not support the audio element
+        </audio><br>
+        <audio controls >
+            <source src="Vichhorha - (Raag.Fm).mp3.mpeg">
+            Your browser does not support the audio element
+            </audio>
+            <hr>
+    <h1>Video Tag</h1>
+            <video controls poster="istockphoto-163642367-1024x1024.jpg" width="500px">
+                <source src = "water 2.mp4">
+                Your video does not support this video element
+            </video>  
+            <hr>
+            <form>
+            <h1>Registration Form</h1> 
+            <label for="Username">Username</label>
+            <input type="text" id="Username" placeholder="Type your name here"> &nbsp; &nbsp;
+            <label for="email_id">Email_id</label>
+            <input type="email" id="email_id" placeholder="Enter your email here" required>
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="password"><br><br> 
+            <label for="number">Contact_NO.</label>
+            <input type="number" id="number"max="4" value="1" placeholder="Contact_NO"><br><br>
+            <label for="gender">Gender</label>
+            <input type="radio" value="Male" name="gender">Male
+            <input type="radio" value="Female" name="gender">Female<br>
+            <label for="checkbox"><h2>Checkbox</h2></label>
+            <input type="checkbox" value="Maths" name="checkbox">Maths
+            <input type="checkbox" value="Social Studies" name="checkbox">Social Studies
+            <input type="checkbox" value="Sanskrit" name="checkbox">Sanskrit
+            <input type="checkbox" value="General Knowledge" name="checkbox">General Knowledge
+            <input type="checkbox" value="Computer" name="checkbox">Computer
+            <input type="checkbox" value="Science" name="checkbox">Science<br><br>
+            <label for="Countary">Countary</label>
+            <select name="Countary"id="Countary">
+                <option value="USA">USA</option>
+                <option value="CANADA">CANADA</option>
+                <option value="GERMANY">GERMANY</option>
+                <option value="JAPAN">JAPAN</option>
+                <option value="THAILAND">THAILAND</option>
+            </select>
+            <br><br>
+            <label for="Countary">Countary</label>
+            <input type="text" id="Countary" name="Coutary" list="Countaries">
+            <datalist id="Countaries">
+                <option value="USA">USA</option>
+                <option value="CANADA">CANADA</option>
+                <option value="GERMANY">GERMANY</option>
+                <option value="JAPAN">JAPAN</option>
+                <option value="THAILAND">THAILAND</option>
+            </datalist><br><br>
+            <laber for="file">Select File</laber>
+            <input type="file" name="Fileupload">
+        </form>
+        <br><br>
+            <label for="textarea"> Type Your Message Here</label>
+            <textarea id="textarea" rows="6" placeholder="Give your valueable feedback"></textarea> <br> <br>
+            <input type="Submit" value="submit"> OR <button type="submit">Submit</button> <hr>
+            <h1>Advance Form</h1>
+</body>
+</html>
